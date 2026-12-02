@@ -28,6 +28,13 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "ai-video-generation": {
+      "commit": "7d428d0d24983303e0e5e8be5101278511701aee",
+      "computedHash": "b56dc538acd6d2714f1413784ac302929a042ea3bab494c050b42405a10c86ac",
+      "skillPath": "tools/video/ai-video-generation/SKILL.md",
+      "source": "inference-sh/skills",
+      "sourceType": "github"
+    },
     "analytics": {
       "commit": "68882ca594fc09dccb6385118df4b06ded66a26e",
       "computedHash": "d427971cc71c44d5c8734195ff69288a75c2022b97a9170ee9312256560a5f72",
