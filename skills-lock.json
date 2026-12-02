@@ -7,6 +7,13 @@
       "source": "inference-sh/skills",
       "sourceType": "github"
     },
+    "belt": {
+      "commit": "86d36c74ad6e1c9203abeb23c5e8026212caf822",
+      "computedHash": "d7d6536bfd67d8c21959d250fdaae5d617a185e89cc8d15f79be126e6cb698e9",
+      "skillPath": ".agents/skills/belt/SKILL.md",
+      "source": "belt-sh/cli",
+      "sourceType": "github"
+    },
     "brainstorming": {
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "computedHash": "a7424777b7f81e3eb9b4556d29fe233553736d8255780d3e1feea190fef61fef",
