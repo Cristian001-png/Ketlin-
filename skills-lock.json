@@ -56,6 +56,13 @@
       "source": "anthropics/skills",
       "sourceType": "github"
     },
+    "nano-banana-2": {
+      "commit": "7d428d0d24983303e0e5e8be5101278511701aee",
+      "computedHash": "f8d3f09c59cf57e77f8167a1059baa9f2eae5ddde10acacd5d06fe47217309bf",
+      "skillPath": "tools/image/nano-banana-2/SKILL.md",
+      "source": "inference-sh/skills",
+      "sourceType": "github"
+    },
     "receiving-code-review": {
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "computedHash": "528d336858d6f7d22cfcb887a249409ce682cb7d37a939cb15a82f2576a35876",
