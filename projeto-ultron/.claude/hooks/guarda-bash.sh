@@ -32,7 +32,7 @@ fi
 
 if [ "$agente" = operador ]; then
   raiz=${CLAUDE_PROJECT_DIR:-$PWD}
-  # Exatamente: [bash|sh] [./ ou raiz/]ultron/fluxos/aprovados/<nome>.sh [argumentos simples]
+  # Exatamente: [bash|sh] [./ ou raiz/]ultron/fluxos/aprovados/<nome>.sh, sem argumentos
   if grep -Eq '[;&|`$<>(){}\\]|\.\.' <<<"$cmd"; then
     echo "guarda-bash: o operador não pode encadear, redirecionar ou subir pastas." >&2
     exit 2
@@ -43,6 +43,10 @@ if [ "$agente" = operador ]; then
   script=${partes[$i]:-}
   script=${script#./}
   script=${script#"$raiz"/}
+  if [ "${#partes[@]}" -gt $((i + 1)) ]; then
+    echo "guarda-bash: o operador roda o fluxo sem argumentos." >&2
+    exit 2
+  fi
   if [[ "$script" =~ ^ultron/fluxos/aprovados/[[:alnum:]_.-]+\.sh$ ]]; then
     exit 0
   fi
