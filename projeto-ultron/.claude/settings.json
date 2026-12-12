@@ -1,4 +1,5 @@
 {
+  "agent": "ultron",
   "permissions": {
     "deny": [
       "Read(**/.env)",
