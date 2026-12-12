@@ -37,6 +37,18 @@ esac
 # Sem agent_type: é a pessoa trabalhando direto na sessão principal.
 [ -z "$agente" ] && exit 0
 
+# Construtor: grava código em qualquer lugar do projeto, menos .claude/, ultron/ e .env.
+if [ "$agente" = construtor ]; then
+  case "$rel" in
+    .claude|.claude/*|ultron|ultron/*)
+      echo "guarda-escrita: o construtor não mexe em .claude/ nem em ultron/ (tentou $rel)." >&2; exit 2 ;;
+  esac
+  case "${rel##*/}" in
+    .env|.env.*) echo "guarda-escrita: o construtor não cria nem edita .env." >&2; exit 2 ;;
+  esac
+  exit 0
+fi
+
 case "$agente" in
   ultron)      pasta=ultron/memoria ;;
   arquiteto)   pasta=ultron/planos ;;
@@ -45,7 +57,6 @@ case "$agente" in
   marketing)   pasta=ultron/conteudo ;;
   vendas)      pasta=ultron/vendas ;;
   evolutor)    pasta=ultron/propostas ;;
-  construtor)  pasta=ultron/fluxos ;;
   *)           pasta="" ;;
 esac
 

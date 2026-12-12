@@ -3,3 +3,4 @@
 - 2026-12-12: pastas de escrita por agente — ultron→memoria, arquiteto→planos, pesquisador→pesquisa, trader→papel, marketing→conteudo, vendas→vendas, evolutor→propostas, construtor→fluxos (fora de aprovados) — pessoa responsável — regra 4 do CLAUDE.md
 - 2026-12-12: operador, critico e agentes sem pasta definida não gravam arquivos; ultron/fluxos/aprovados é só de pessoas e ultron/log só do hook diario.sh — pessoa responsável — padrão mais restrito até haver decisão
 - 2026-12-12: git push e acesso a .env bloqueados por hook para todos; operador só roda scripts de ultron/fluxos/aprovados — pessoa responsável — testes dos hooks
+- 2026-12-12: construtor passa a gravar código em qualquer pasta do projeto, menos .claude/, ultron/ e .env (antes: ultron/fluxos) — pessoa responsável — regras do construtor.md

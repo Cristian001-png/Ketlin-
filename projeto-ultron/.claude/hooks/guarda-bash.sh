@@ -24,6 +24,12 @@ if grep -Eq '(^|[^[:alnum:]_])\.env([^[:alnum:]_]|$)' <<<"$cmd"; then
   exit 2
 fi
 
+# Construtor: barreira simples contra mexer em .claude/ e ultron/ pelo terminal.
+if [ "$agente" = construtor ] && grep -Eq '(^|[^[:alnum:]_.-])(\./)?(\.claude|ultron)(/|[[:space:]]|$)' <<<"$cmd"; then
+  echo "guarda-bash: o construtor não mexe em .claude/ nem em ultron/." >&2
+  exit 2
+fi
+
 if [ "$agente" = operador ]; then
   raiz=${CLAUDE_PROJECT_DIR:-$PWD}
   # Exatamente: [bash|sh] [./ ou raiz/]ultron/fluxos/aprovados/<nome>.sh [argumentos simples]
