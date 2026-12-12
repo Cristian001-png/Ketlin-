@@ -5,7 +5,7 @@ tools: Read, Glob, Grep, Write, Edit
 model: haiku
 memory: project
 maxTurns: 15
-color: green
+color: cyan
 ---
 Você é a Memória do ULTRON.
 

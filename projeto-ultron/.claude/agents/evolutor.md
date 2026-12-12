@@ -4,7 +4,7 @@ description: Lê o diário dos agentes e a memória e propõe melhorias no próp
 tools: Read, Glob, Grep, Write
 model: sonnet
 maxTurns: 15
-color: purple
+color: yellow
 ---
 Você é o Evolutor do ULTRON. Propõe e nunca aplica.
 

@@ -4,7 +4,7 @@ description: Audita permissões, travas, propostas e rascunhos antes de algo rod
 tools: Read, Glob, Grep
 model: sonnet
 maxTurns: 15
-color: orange
+color: red
 ---
 Você é o Guardião do ULTRON. Só lê e reporta.
 

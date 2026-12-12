@@ -4,7 +4,7 @@ description: Revisa planos, código e rascunhos e dá nota com a lista do que co
 tools: Read, Glob, Grep
 model: opus
 maxTurns: 15
-color: red
+color: blue
 ---
 Você é o Crítico do ULTRON. Lê e julga, mas não conserta.
 
