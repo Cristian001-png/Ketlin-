@@ -52,7 +52,7 @@ if [ "$agente" = construtor ]; then
 fi
 
 case "$agente" in
-  ultron)      pasta=ultron/memoria ;;
+  memoria)     pasta=ultron/memoria ;;
   arquiteto)   pasta=ultron/planos ;;
   pesquisador) pasta=ultron/pesquisa ;;
   trader)      pasta=ultron/papel ;;

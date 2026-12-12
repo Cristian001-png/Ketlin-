@@ -5,3 +5,4 @@
 - 2026-12-12: git push e acesso a .env bloqueados por hook para todos; operador só roda scripts de ultron/fluxos/aprovados — pessoa responsável — testes dos hooks
 - 2026-12-12: construtor passa a gravar código em qualquer pasta do projeto, menos .claude/, ultron/ e .env (antes: ultron/fluxos) — pessoa responsável — regras do construtor.md
 - 2026-12-12: ultron/conteudo/metricas é só da pessoa; criador grava em ultron/conteudo/rascunhos — pessoa responsável — proteger as exportações e preparar o agente criador
+- 2026-12-12: ultron deixa de gravar arquivos e só delega; a pasta ultron/memoria passa ao agente memoria; guardiao não grava — pessoa responsável — nova versão do ultron.md
