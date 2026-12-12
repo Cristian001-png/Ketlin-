@@ -26,8 +26,10 @@ case "$alvo" in
   *) echo "guarda-escrita: $alvo fica fora do projeto." >&2; exit 2 ;;
 esac
 
-# Pastas que nenhum agente grava: só pessoas (aprovados) ou o hook (log).
+# Pastas que nenhum agente grava: só pessoas (aprovados, metricas) ou o hook (log).
 case "$rel" in
+  ultron/conteudo/metricas/*)
+    [ -n "$agente" ] && { echo "guarda-escrita: só uma pessoa grava em ultron/conteudo/metricas/." >&2; exit 2; } ;;
   ultron/fluxos/aprovados/*)
     [ -n "$agente" ] && { echo "guarda-escrita: só uma pessoa grava em ultron/fluxos/aprovados/." >&2; exit 2; } ;;
   ultron/log/*)
@@ -55,6 +57,7 @@ case "$agente" in
   pesquisador) pasta=ultron/pesquisa ;;
   trader)      pasta=ultron/papel ;;
   marketing)   pasta=ultron/conteudo ;;
+  criador)     pasta=ultron/conteudo/rascunhos ;;
   vendas)      pasta=ultron/vendas ;;
   evolutor)    pasta=ultron/propostas ;;
   *)           pasta="" ;;
