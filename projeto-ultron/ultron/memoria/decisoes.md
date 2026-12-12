@@ -8,3 +8,5 @@
 - 2026-12-12: ultron deixa de gravar arquivos e só delega; a pasta ultron/memoria passa ao agente memoria; guardiao não grava — pessoa responsável — nova versão do ultron.md
 - 2026-12-12: agente memoria grava em ultron/memoria e na sua memória própria .claude/agent-memory/memoria/ (memory: project) — pessoa responsável — frontmatter do memoria.md
 - 2026-12-12: leads (ultron/vendas/leads-*.md) e rascunhos de vendas ficam fora do GitHub via .gitignore — pessoa responsável — LGPD
+- 2026-12-12: settings.json nega .env, secrets, git push, rm -rf, curl, wget e sudo para todos, e desliga o modo que pula permissões — pessoa responsável — item 1 da auditoria do guardiao
+- 2026-12-12: guarda-escrita e guarda-bash anotam cada bloqueio em ultron/log/agentes.log — pessoa responsável — evidência para o evolutor
