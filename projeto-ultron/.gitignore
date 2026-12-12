@@ -1,0 +1,4 @@
+# Dados de leads (LGPD): ficam só na máquina, nunca no GitHub.
+ultron/vendas/leads-*.md
+ultron/vendas/rascunhos/*
+!ultron/vendas/rascunhos/.gitkeep

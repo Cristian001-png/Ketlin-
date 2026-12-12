@@ -7,3 +7,4 @@
 - 2026-12-12: ultron/conteudo/metricas é só da pessoa; criador grava em ultron/conteudo/rascunhos — pessoa responsável — proteger as exportações e preparar o agente criador
 - 2026-12-12: ultron deixa de gravar arquivos e só delega; a pasta ultron/memoria passa ao agente memoria; guardiao não grava — pessoa responsável — nova versão do ultron.md
 - 2026-12-12: agente memoria grava em ultron/memoria e na sua memória própria .claude/agent-memory/memoria/ (memory: project) — pessoa responsável — frontmatter do memoria.md
+- 2026-12-12: leads (ultron/vendas/leads-*.md) e rascunhos de vendas ficam fora do GitHub via .gitignore — pessoa responsável — LGPD
