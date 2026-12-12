@@ -63,6 +63,11 @@ case "$agente" in
   *)           pasta="" ;;
 esac
 
+# Memória própria do agente (frontmatter memory: project): .claude/agent-memory/<agente>/
+case "$rel" in
+  .claude/agent-memory/"$agente"/*) [ "$agente" = memoria ] && exit 0 ;;
+esac
+
 if [ -z "$pasta" ]; then
   echo "guarda-escrita: o agente '$agente' não tem pasta de escrita; devolva o resultado ao ULTRON." >&2
   exit 2
