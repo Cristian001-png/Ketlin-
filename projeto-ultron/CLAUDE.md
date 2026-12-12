@@ -1,6 +1,6 @@
 # Projeto ULTRON
 
-Sistema de agentes do Claude Code: o ULTRON (agente mestre) e 12 especialistas em .claude/agents/. Responsável: [SEU NOME].
+Sistema de agentes do Claude Code: o ULTRON (agente mestre) e 12 especialistas em .claude/agents/. Responsável: ULTRON.
 
 ## Pastas
 - ultron/planos: planos do arquiteto
